@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome | Vaishnavi Thakre</title>
+
+  <!-- External CSS -->
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #ffffff;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #ff0000;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    main {
+      max-width: 800px;
+      margin: 40px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #70befe;
+    }
+
+    img {
+      display: block;
+      margin: 20px auto;
+      border-radius: 15px;
+      width: 300px;
+    }
+
+    p {
+      line-height: 1.6;
+      font-size: 1.1rem;
+    }
+
+    a {
+      color: #0078d7;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    button {
+      display: block;
+      margin: 30px auto;
+      background-color: #ff5500;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 1rem;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #005bb5;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      padding: 15px;
+      background-color: #f8f9fa;
+      color: #555;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Welcome to My First Webpage</h1>
+  </header>
+
+  <main>
+    <h2>About Me</h2>
+    <p>
+      Hi! I'm <strong>vaishnavi Thakre</strong>, an aspiring web developer currently
+      learning HTML, CSS, and JavaScript. This is my first internship project under
+      <b>ApexPlanet Software Pvt. Ltd.</b>
+    </p>
+
+    <img src="https://apexplanet.in/wp-content/uploads/2023/08/apspl9-1024x381.png" alt="Web Development Image" />
+
+    <h2>Connect with Me</h2>
+    <p>
+      You can view my work and updates on 
+      <a href="https://www.linkedin.com" target="_blank">LinkedIn</a> or 
+      check out my projects on 
+      <a href="https://github.com" target="_blank">GitHub</a>.
+    </p>
+
+    <button onclick="showMessage()">Press here!</button>
+  </main>
+
+  <footer>
+    © 2025 vaishnavi Thakre | Created for ApexPlanet Internship
+  </footer>
+
+
+  <script>
+    function showMessage() {
+      alert("Thankyou for Visiting My Website ☺️");
+    }
+  </script>
+</body>
+</html>
